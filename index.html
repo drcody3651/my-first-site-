@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR CODY - 무타공 드레스룸</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #e94560, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .tagline {
+            font-size: 1.5rem;
+            color: #a2d2ff;
+            margin-bottom: 40px;
+        }
+
+        .features {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 900px;
+        }
+
+        .feature-card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 16px;
+            width: 250px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .feature-desc {
+            color: #b8c5d6;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .cta-btn {
+            margin-top: 50px;
+            padding: 18px 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #e94560, #ff6b6b);
+            border: none;
+            border-radius: 50px;
+            color: #fff;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(233,69,96,0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1 class="logo">DR CODY</h1>
+        <p class="tagline">무타공 드레스룸 시스템</p>
+        
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🔩</div>
+                <h3 class="feature-title">무타공 설치</h3>
+                <p class="feature-desc">벽에 구멍 없이 설치하는 특허 확장봉 기술</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏠</div>
+                <h3 class="feature-title">전월세 맞춤</h3>
+                <p class="feature-desc">이사해도 그대로 가져가는 나만의 드레스룸</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚙️</div>
+                <h3 class="feature-title">모듈형 시스템</h3>
+                <p class="feature-desc">공간에 맞게 자유롭게 구성 가능</p>
+            </div>
+        </div>
+
+        <button class="cta-btn" onclick="alert('🎉 GitHub + Vercel 배포 체험 성공!')">
+            자세히 보기
+        </button>
+    </section>
+
+    <footer>
+        © 2025 DR CODY | 바이브 코딩으로 만든 첫 번째 웹사이트 🚀
+    </footer>
+</body>
+</html>
